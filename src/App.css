@@ -1,38 +1,103 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
 .App {
-  text-align: center;
+    min-height: 100vh;
+    padding: 30px 7%;
+    transition: 0.3s ease;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* LIGHT MODE */
+.App.light {
+    background: #f4f1e9;
+    color: #252525;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* DARK MODE */
+.App.dark {
+    background: #151923;
+    color: #f5f5f5;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #8b6914;
+    font-size: 32px;
 }
 
-.App-link {
-  color: #61dafb;
+.App.dark h1 {
+    color: #e5c76b;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+h2 {
+    margin-bottom: 20px;
+}
+
+h3 {
+    margin: 20px 0 12px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+    margin: 30px 0;
+}
+
+.App.dark hr {
+    border-color: #414858;
+}
+
+/* BOUTONS */
+button {
+    border: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.85;
+}
+
+/* DARK MODE BUTTON */
+.theme-button {
+    display: block;
+    margin-left: auto;
+    background: #252525;
+    color: white;
+}
+
+.App.dark .theme-button {
+    background: #e5c76b;
+    color: #151923;
+}
+
+a {
+    display: inline-block;
+    text-decoration: none;
+    background-color: #6250b5;
+    color: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: bold;
+    margin: 15px 0;
+    transition: 0.3s;
+}
+
+a:hover {
+    background-color: #48358f;
+    transform: translateY(-3px);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
 }
